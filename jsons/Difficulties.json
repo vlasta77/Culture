@@ -1,15 +1,15 @@
 [
 	{
 		"name": "Fair",
-		"baseHappiness": 16,
+		"baseHappiness": 25,
 		"extraHappinessPerLuxury": 0,
 		"researchCostModifier": 1.0,
 		"unitCostModifier": 1,
 		"unitSupplyBase": 8,
 		"unitSupplyPerCity": 2,
-		"buildingCostModifier": 0.1,
+		"buildingCostModifier": 0.5,
 		"policyCostModifier": 1,
-		"unhappinessModifier": 1,
+		"unhappinessModifier": 2,
 		"barbarianBonus": 0.5,
 		"barbarianSpawnDelay": 2,
 		"playerBonusStartingUnits": ["Scout", "Scout"],
@@ -23,7 +23,7 @@
 		"aiFreeTechs": [],
 		"aiMajorCivBonusStartingUnits": ["Scout", "Scout"],
 		"aiCityStateBonusStartingUnits": [],
-		"aiUnhappinessModifier": 1,
+		"aiUnhappinessModifier": 2,
 		"aisExchangeTechs": true,
 		"turnBarbariansCanEnterPlayerTiles": 25,
 		"clearBarbarianCampReward": 1000
