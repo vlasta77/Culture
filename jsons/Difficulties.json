@@ -28,4 +28,33 @@
 		"turnBarbariansCanEnterPlayerTiles": 25,
 		"clearBarbarianCampReward": 1000
 	}
+	{
+		"name": "UnFair",
+		"baseHappiness": 25,
+		"extraHappinessPerLuxury": 0,
+		"researchCostModifier": 1.0,
+		"unitCostModifier": 1,
+		"unitSupplyBase": 8,
+		"unitSupplyPerCity": 2,
+		"buildingCostModifier": 1,
+		"policyCostModifier": 1,
+		"unhappinessModifier": 2,
+		"barbarianBonus": 0.5,
+		"barbarianSpawnDelay": 2,
+		"playerBonusStartingUnits": ["Scout", "Scout"],
+		"aiDifficultyLevel": "Fair",
+		"aiCityGrowthModifier": 1,
+		"aiUnitCostModifier": 1,
+		"aiWonderCostModifier": 1,
+		"aiBuildingMaintenanceModifier": 0.5,
+		"aiUnitMaintenanceModifier": 0.5,
+		"aiUnitSupplyModifier": 0,
+		"aiFreeTechs": [],
+		"aiMajorCivBonusStartingUnits": ["Scout", "Scout"],
+		"aiCityStateBonusStartingUnits": [],
+		"aiUnhappinessModifier": 1.5,
+		"aisExchangeTechs": true,
+		"turnBarbariansCanEnterPlayerTiles": 25,
+		"clearBarbarianCampReward": 1000
+	}
 ]
